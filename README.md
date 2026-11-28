@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [OpenHUD](https://github.com/ultron-hq/openhud) - MCP server that gives Claude Code, Codex or any MCP agent screenshots, mouse and keyboard on Windows, macOS and Linux, with a Teach mode that highlights each step for the person to click
