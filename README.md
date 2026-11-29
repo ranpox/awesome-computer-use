@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [computer-use-linux](https://github.com/m3lonxd/computer-use-linux) - Cross-platform desktop and live terminal control for AI agents (CLI, 32-tool MCP server, HTTP, Skill) with AT-SPI/UIA/AX identity-proof refs, 0.1s PipeWire screenshots, --after diffs, and parallel per-agent cursors.
