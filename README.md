@@ -132,6 +132,7 @@ Many papers here are organized and identified using a visualization tool develop
 - [WebMarker](https://github.com/reidbarber/webmarker)
 - [Cua](https://github.com/trycua/cua)
 - [Fazm](https://github.com/m13v/fazm) - Open-source voice-controlled AI agent for macOS using accessibility APIs and ScreenCaptureKit
+- [AgentCut](https://github.com/AmirS2411/agentcut) - macOS screen recorder that computer-use agents drive over MCP; turns an agent run into a demo video with auto-zoom and step captions plus a written step-by-step guide
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
