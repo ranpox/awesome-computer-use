@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [Deskfish](https://github.com/0x11c11e/deskfish) - Open-source computer-use agent with its own sandboxed Linux desktop in a Podman or Docker container, watched live from a desktop app, VS Code or a browser. Works with Claude, Grok or any OpenAI-compatible model.
