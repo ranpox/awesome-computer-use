@@ -115,6 +115,7 @@ Many papers here are organized and identified using a visualization tool develop
 
 ## Projects
 - [ClawBox](https://github.com/coderkk1992/clawbox) - Run OpenClaw AI agent in a sandboxed Linux VM with native macOS UI. 5-minute setup, no CLI required.
+- [Cloudbrowser](https://cloudbrowser.tv) - Persistent cloud Chrome for AI agents with isolated browser sessions, CDP access, and pause/resume controls.
 - [OpenInterpreter](https://github.com/OpenInterpreter/open-interpreter)
 - [OpenAdapt](https://github.com/OpenAdaptAI/OpenAdapt)
 - [OpenInterface](https://github.com/AmberSahdev/Open-Interface/)
