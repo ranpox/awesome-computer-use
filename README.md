@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [windows-computer-use](https://github.com/gongzhang9396-ui/windows-computer-use) - Lightweight Windows desktop automation MCP server (native UIA Set-of-Marks, WinRT OCR, pure-Pillow icon matching, persistent Python REPL, ~20 ms capture, zero-OCR OS modal guard, and Win32 relative mouse for 3D engines like UE5)
