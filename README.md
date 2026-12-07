@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [kumoba](https://github.com/Parassharmaa/kumoba) - Self-hosted sandboxes for computer-use agents: each one is a hardware-isolated VM that boots in under a second with a Linux desktop and Chromium, which agents drive through CLI commands or MCP tools while you watch live in the browser. Apache-2.0.
