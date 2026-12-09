@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [InstaBox](https://instabox.sh) - Cloud computer SDK for computer-use agents with Linux desktop Firecracker microVMs, dedicated Apple Silicon macOS 26 sandboxes, Android 14 with adb, and per-second NVIDIA GPUs.
