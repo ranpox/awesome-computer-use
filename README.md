@@ -247,6 +247,7 @@ Your browser, but smarter. And it does things for you.
 - [WebOperator](https://github.com/KazKozDev/WebOperator) - A small browser agent that lives inside Chrome (formerly Browser Agent Extension). `1 ⭐`.
 - [Izan.io](https://github.com/ekingunoncu/izan.io) - 17 plus providers, no-code action recorder. `29 ⭐`.
 - [Browser Control](https://github.com/dhamaniasad/browser-control) - Gemini multimodal browser automation. `16 ⭐`.
+- [Mearl](https://github.com/mearlhq/mearl) - Unified CLI, Skill, and MCP toolkit for signed-in Chrome (with live mocks), macOS/Windows/Linux desktop apps, and real iOS/Android devices. `12 ⭐`.
 
 ## Desktop-Native AI Assistants
 
