@@ -136,4 +136,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
 - [antigravity-computer-use](https://github.com/TanNguyen234/antigravity-computer-use) - Windows desktop GUI automation plugin & hardened MCP wrapper for Cua Driver (63 -> 36 tools, UIA batching, 3-tier PreToolUse safety gate, locally compiled Win32 focus border).
-- [antigravity-browser-use](https://github.com/TanNguyen234/antigravity-browser-use) - Real-Chrome CDP MCP wrapper & plugin for Cua Driver (63 -> 21 tools, existing-profile cookies, auto semantic_v2 snapshot compaction, tab-scoped focus border).
+- [antigravity-browser-use](https://github.com/TanNguyen234/antigravity-browser-use) - Real-Chrome CDP MCP wrapper & plugin for Cua Driver (63 -> 21 tools, existing-profile cookies, SPA/OOPIF semantic_v2 snapshot compaction, head+tail page text, 3-tier safety gate, tab-scoped focus border).
