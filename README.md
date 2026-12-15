@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Single ~8 MB zero-`unsafe` Rust MCP server (21 tools, <5k schema tokens, MIT/Apache-2.0) for Windows/Linux/macOS desktop automation and signed-in Chrome browser control.
