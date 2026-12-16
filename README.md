@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [Open-Skydive](https://github.com/lancelin111/open-skydive) - Sub-100ms real-time macOS computer-use stack built on Freefall: Skydive-style cloud engine (Shadow KV + Micro-DSL + Guardian) + hardened Swift client + local voice and MCP server. MIT.
