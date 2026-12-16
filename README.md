@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [TestMu Embody](https://www.testmuai.com/embody/) - Hosted machines for computer-use agents, leased by the minute over one MCP server: macOS with Xcode, iOS Simulator, Linux desktop, Android emulator, real Android phones and real iPhones. The agent takes screenshots, taps, types and runs commands, then releases the machine, which is wiped.
