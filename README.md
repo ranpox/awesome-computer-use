@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [Grip (gripui)](https://gripui.com/docs) - Local CLI and stdio MCP server (`com.gripui/grip`) that lets AI agents drive local Chrome (CDP) or Firefox (WebDriver BiDi) via structured page state (`gripui hud`) and numbered action refs (`gripui do <n>`), with mid-run human handoff for logins, 2FA, and CAPTCHAs. Paid commercial software from DOSAYGO ($129/yr Solo Dev, $499/yr Pro Runner; no free tier).
