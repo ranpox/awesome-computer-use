@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [CrossDive](https://github.com/yoligehude14753/crossdive) - Click-by-element-id GUI control for desktop (macOS/Windows/Linux) and Android background virtual displays; click-through overlay, local models, MIT.
