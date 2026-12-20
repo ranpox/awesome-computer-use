@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [codex go](https://github.com/chongyangzhang92-hub/codex-go) - Open-source Android coding & computer-use agent combining native ARM64 Codex CLI, an isolated no-root Android virtual display (`720x1600`), a BYOK Dot/Muse cloud-computer companion, and full bundled self-compiling source inside the APK (`codex-go-source` + `scripts/self-build-on-device.sh`).
