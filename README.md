@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [Chute](https://github.com/RJ-14/chute) - Open-source, cross-platform (Windows, macOS, Linux) computer-use desktop overlay with Hybrid OS Accessibility Tree + Vision modes, free-model failover, local Ollama, Live Captions, and an Actor-Verifier steering loop.
