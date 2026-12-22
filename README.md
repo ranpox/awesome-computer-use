@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [Freedive](https://github.com/wawo-123/freedive) - Native Windows full-duplex voice & real-time desktop AI agent (2–9 ms local fast paths, WASAPI/WebRTC AEC barge-in, offline Whisper/Qwen3-ASR, UIA + WinRT OCR grounding, live screen annotations, and standalone x64 MSI)
