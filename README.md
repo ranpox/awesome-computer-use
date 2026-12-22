@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [OpenTiara](https://github.com/openkeep/opentiara) - Local-first human sidecar MCP server for computer-use and coding agents: hands SMS/app 2FA, Passkeys, Cloudflare Turnstile and irreversible checkout or delete approvals to the user's phone, with zero plaintext secret bytes sent to the LLM.
