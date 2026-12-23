@@ -132,6 +132,7 @@ Many papers here are organized and identified using a visualization tool develop
 - [WebMarker](https://github.com/reidbarber/webmarker)
 - [Cua](https://github.com/trycua/cua)
 - [Fazm](https://github.com/m13v/fazm) - Open-source voice-controlled AI agent for macOS using accessibility APIs and ScreenCaptureKit
+- [Heliox OS](https://github.com/VyomKulshrestha/Heliox-OS) - Open-source desktop agent for Windows, macOS and Linux that shows its plan, asks before risky steps and can undo file changes
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
