@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [Nuri](https://github.com/lsszz2100/Nuri) - Open-source Windows AI browser and computer-use agent that drives your own AI CLI subscription (Claude Code, Codex CLI or Antigravity CLI), with approval prompts for sensitive actions.
