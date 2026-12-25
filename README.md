@@ -134,4 +134,5 @@ Many papers here are organized and identified using a visualization tool develop
 - [Fazm](https://github.com/m13v/fazm) - Open-source voice-controlled AI agent for macOS using accessibility APIs and ScreenCaptureKit
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
+- [skydive_worker](https://github.com/octer-ai/skydive_worker) - macOS workspace for ChatGPT Skydive that tracks changing Feishu requests, routes replies to the original chats and keeps reusable lessons in local memory.
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
