@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [OpenDive](https://github.com/charleypepito1/opendive) - Apache-2.0 voice-first desktop computer-use agent for macOS, Windows, and Linux reading OS accessibility, live browser DOM, and an optional local router before on-demand RAM-only vision
