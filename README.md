@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [Kumoro](https://github.com/SatyamSaitama/kumoro) - Open-source macOS agent with its own cursor that checks each step before the next, can teach a task by drawing on screen, and runs on a local model or your own AI plan.
