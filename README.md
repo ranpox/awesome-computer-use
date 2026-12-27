@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) - Open-source (Apache-2.0) Windows desktop AI agent and background browser-use harness (no focus steal) with a bidirectional MCP bridge, unattended Goal Mode, and local LLM support (llama.cpp/GGUF, Ollama, LM Studio).
