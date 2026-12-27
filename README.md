@@ -135,3 +135,4 @@ Many papers here are organized and identified using a visualization tool develop
 - [Lumen](https://github.com/omxyz/lumen) - Vision-first browser agent with self-healing deterministic replay. Screenshot → model → action loop over CDP, multi-provider support.
 - [computer agents](https://computer-agents.com)
 - [Terminator](https://github.com/mediar-ai/terminator) - Playwright-like automation for Windows desktop apps using native accessibility APIs
+- [rgc-cli](https://github.com/vusiif/rgc-cli) - Fast pure-Rust (~4.1 MB) cross-platform screen capture CLI, sub-50ms persistent stdio pipe, and 8-tool MCP server for computer-use GUI agents (PerMonitorV2 HiDPI, Set-of-Mark + Windows UIA fusion, fail-closed privacy redaction, template matching, and diff cropping).
