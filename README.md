@@ -114,6 +114,7 @@ Many papers here are organized and identified using a visualization tool develop
 - [Adversarial Attacks on Multimodal Agents](https://arxiv.org/abs/2406.12814)
 
 ## Projects
+- [ru-skydive](https://github.com/uniteonline/ru-open-skydive) - Native Rust + Tauri v2 Windows 10/11 autonomous desktop agent (84.5% Official Mean on Microsoft WAA 154 tasks, raw JSON published) and standalone stdio MCP server (`ru-skydive-mcp.exe`) with COM UIA, 40ms offline Cyrillic/Latin OCR, zero-focus-steal background mode (`CreateDesktopW`), and local banking/password PrivacyGuard.
 - [ClawBox](https://github.com/coderkk1992/clawbox) - Run OpenClaw AI agent in a sandboxed Linux VM with native macOS UI. 5-minute setup, no CLI required.
 - [OpenInterpreter](https://github.com/OpenInterpreter/open-interpreter)
 - [OpenAdapt](https://github.com/OpenAdaptAI/OpenAdapt)
